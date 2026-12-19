@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Pixelify Sans", system-ui, sans-serif;
+  --font-sans: "Pixelify Sans", system-ui, sans-serif;
+  --font-mono: "Pixelify Sans", "JetBrains Mono", monospace;
+  --font-pixel: "Pixelify Sans", system-ui, sans-serif;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    font-family: var(--font-sans);
+    letter-spacing: 0.015em;
+  }
+}
+
+.pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* Authentic 16-bit SNES RPG stepped wood/emerald-brass pixel panel */
+.pixel-box {
+  background-color: #0b1710;
+  border: 3px solid #2e6340;
+  box-shadow:
+    inset 0 0 0 2px #142c1d,
+    inset 0 2px 0 2px rgba(134, 239, 172, 0.16),
+    inset 0 -3px 0 2px rgba(2, 6, 4, 0.7),
+    5px 5px 0 #020503;
+}
+
+.pixel-box-gold {
+  background-color: #161108;
+  border: 3px solid #a17428;
+  box-shadow:
+    inset 0 0 0 2px #2c200d,
+    inset 0 2px 0 2px rgba(253, 224, 71, 0.2),
+    inset 0 -3px 0 2px rgba(10, 6, 2, 0.75),
+    5px 5px 0 #040301;
+}
+
+.pixel-btn {
+  border: 2px solid #2c5c3d;
+  background-color: #102217;
+  box-shadow:
+    inset 0 2px 0 rgba(167, 243, 208, 0.12),
+    inset 0 -2px 0 rgba(0, 0, 0, 0.6),
+    3px 3px 0 #020503;
+  transition: transform 80ms steps(2), background-color 100ms ease, border-color 100ms ease;
+}
+
+.pixel-btn:hover {
+  border-color: #4ade80;
+  background-color: #183523;
+}
+
+.pixel-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 #020503;
+}
+
+.pixel-btn-active {
+  border: 2px solid #86efac;
+  background-color: #19472a;
+  box-shadow:
+    inset 0 2px 0 rgba(220, 252, 231, 0.26),
+    inset 0 -2px 0 rgba(2, 10, 5, 0.65),
+    3px 3px 0 #020503;
+}
+
+.pixel-text-shadow {
+  text-shadow: 3px 3px 0 #020503;
+}
+
+.pixel-text-shadow-sm {
+  text-shadow: 2px 2px 0 #020503;
+}

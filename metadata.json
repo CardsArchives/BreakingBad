@@ -1,0 +1,6 @@
+{
+  "name": "HeisenSprite Stage",
+  "description": "Interactive 8-directional pixel-art hero animator, playable stage, and sprite sheet exporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
